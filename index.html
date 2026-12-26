@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Mongi — Your daily puzzle habit</title>
-  <meta name="description" content="Mongi is a daily puzzle game with 18 hand-crafted games across three categories: words, numbers, and colors. Fresh puzzles every morning." />
+  <meta name="description" content="Mongi is a daily puzzle game with 18 hand-crafted games across three categories: words, numbers, and colors. Play in your browser or download Mongi for iOS, Android or HarmonyOS." />
 
   <link rel="icon" type="image/png" href="assets/mongi-icon.png" />
   <link rel="apple-touch-icon" href="assets/mongi-icon.png" />
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Mongi — Your daily puzzle habit" />
   <meta property="og:description" content="18 hand-crafted puzzle games across three daily categories: words, numbers, and colors." />
-  <meta property="og:image" content="https://mongi.app/assets/mongi-icon.png" />
+  <meta property="og:image" content="https://mongi.app/assets/tour/cover.webp" />
   <meta property="og:url" content="https://mongi.app" />
   <meta name="twitter:card" content="summary_large_image" />
 
@@ -114,7 +114,7 @@
       position: relative;
       overflow: hidden;
       background: linear-gradient(135deg, #ECFEFF 0%, #FFF7ED 60%, #FFEDD5 100%);
-      padding: 80px 0 120px;
+      padding: 68px 0 80px;
     }
 
     .hero::before {
@@ -131,7 +131,7 @@
       position: relative;
       display: grid;
       grid-template-columns: 1.1fr 1fr;
-      gap: 64px;
+      gap: 24px;
       align-items: center;
     }
 
@@ -139,15 +139,12 @@
       font-size: 64px;
       font-weight: 900;
       line-height: 1.05;
-      letter-spacing: -2.5px;
+      letter-spacing: -.028em;
       margin: 0 0 18px 0;
       color: var(--ink);
     }
     .hero h1 .accent {
-      background: linear-gradient(135deg, var(--mint-1), var(--sunset-1));
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
+      color: #087365;
     }
     .hero p.lede {
       font-size: 20px;
@@ -162,26 +159,17 @@
       gap: 12px;
       flex-wrap: wrap;
     }
-    .play-web {
-      margin: 16px 0 0 0;
-      font-size: 14px;
-      color: var(--ink-2);
-    }
-    .play-web a {
-      color: var(--accent);
-      font-weight: 700;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-    .play-web a:hover {
-      text-decoration: none;
-    }
+    .play-web { display:flex; align-items:center; gap:20px; flex-wrap:wrap; margin:0 0 32px; }
+    .play-web a { font-weight:750; color:#07584f; }
+    .play-web .play { padding:14px 22px; border-radius:36px; background:#087365; color:white; }
+    .play-web .play:hover { text-decoration:none; background:#10594f; }
+    .eyebrow { color:#07584f; font-size:13px; font-weight:800; letter-spacing:.13em; text-transform:uppercase; margin:0 0 16px; }
     .badge {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      padding: 10px 16px;
-      min-width: 160px;
+      padding: 11px 12px;
+      min-width: 136px;
       background: var(--ink);
       color: #fff;
       border-radius: 10px;
@@ -203,118 +191,88 @@
       border-radius: 7px;
       object-fit: cover;
     }
-    .badge.static {
-      cursor: default;
-      position: relative;
-    }
-    .badge.static:hover {
-      transform: none;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
-    }
-    .badge.static::after,
-    .badge.live::after {
-      content: "Live";
-      position: absolute;
-      top: -8px;
-      right: -8px;
-      background: #22C55E;
-      color: #fff;
-      font-size: 9px;
-      font-weight: 800;
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-      padding: 3px 6px;
-      border-radius: 4px;
-    }
-    .badge.live {
-      position: relative;
-    }
     .badge .label { display: flex; flex-direction: column; line-height: 1.15; align-items: flex-start; }
     .badge .label .small { font-size: 10px; font-weight: 500; letter-spacing: 0.2px; opacity: 0.78; }
     .badge .label .main { font-size: 16px; font-weight: 700; letter-spacing: -0.2px; }
-    .badge.coming-soon {
-      background: #2A2F3A;
-      color: rgba(255,255,255,0.7);
-      cursor: default;
-      box-shadow: none;
-      position: relative;
+    .hero-phones { position:relative; aspect-ratio:1; width:100%; max-width:520px; margin:auto; isolation:isolate; }
+    .hero-phones::before {
+      content:""; position:absolute; inset:5%; border-radius:50%; z-index:-1;
+      background:linear-gradient(#fff3 1px,transparent 1px),linear-gradient(90deg,#fff3 1px,transparent 1px),
+                 linear-gradient(135deg,#ffe16a,#ff8e70 76%,#fa7198);
+      background-size:36px 36px,36px 36px,cover; transform:rotate(-12deg);
     }
-    .badge.coming-soon:hover { transform: none; box-shadow: none; }
-    .badge.coming-soon::after {
-      content: "Coming soon";
-      position: absolute;
-      top: -8px;
-      right: -8px;
-      background: var(--accent);
-      color: #fff;
-      font-size: 9px;
-      font-weight: 800;
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-      padding: 3px 6px;
-      border-radius: 4px;
+    .hero-phones img, .hero-phones span { position:absolute; }
+    .device { width:39%; height:auto; top:6%; border:clamp(4px,.55vw,7px) solid #15203a;
+      border-radius:15% / 7%; box-shadow:0 20px 34px #53283740; }
+    .device:first-child { left:9%; transform:rotate(-10deg); }
+    .device:nth-child(2) { right:10%; transform:rotate(10deg); }
+    .mongoose-hero { width:53%; left:23%; bottom:-3%; filter:drop-shadow(0 10px 10px #56221230); }
+    .hero-phones span { font-size:clamp(30px,4vw,52px); color:#087365; line-height:1; }
+    .hero-phones span:nth-last-child(2) { top:0; left:0; }
+    .hero-phones span:last-child { bottom:8%; right:0; color:#f77545; }
+    section[id] { scroll-margin-top:68px; }
+    #tour { background:#141e38; color:white; padding:56px 0 64px; }
+    #tour .eyebrow { color:#95f4d6; margin:0 0 4px; }
+    #tour h2 { margin:0; font-size:clamp(28px,3.4vw,40px); line-height:1.2; letter-spacing:-.04em; }
+    .tour-head, .tour-controls, .tour-pager { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .tour-media { display:grid; grid-template-columns:1.18fr 1fr; align-items:center; gap:20px; margin:28px 0 14px; }
+    .tour-media video { width:100%; aspect-ratio:4/3; background:#091325; border-radius:20px; }
+    .tour-media .shots { display:grid; gap:14px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .shots img { height:auto; width:100%; display:block; border-radius:18px; }
+    .shots a { cursor:zoom-in; }
+    .shots.tablet { grid-template-columns:1fr; }
+    #tour button { font:inherit; font-size:15px; font-weight:650; cursor:pointer; border:none; color:white;
+       background:#2a3858; border-radius:28px; min-width:44px; min-height:44px; padding:0 14px; }
+    #tour button:hover { background:#405074; }
+    #tour button[aria-pressed=true] { background:#94f3d6; color:#12213a; }
+    #tour .tour-pager button { font-size:22px; padding:0; }
+    .tour-pager { justify-content:center; font-size:14px; font-weight:650; }
+    .tour-pager output { min-width:82px; text-align:center; }
+    .tour-controls { gap:6px; }
+    .tour-foot { display:grid; grid-template-columns:1.18fr 1fr; gap:20px; align-items:center; color:#d2def5; }
+    .tour-foot p { margin:0; }
+    #zoom { border:0; background:#141e38; color:white; border-radius:20px; padding:10px; max-width:96vw; max-height:96dvh; }
+    #zoom::backdrop { background:#070d1de8; }
+    #zoom img { display:block; max-width:100%; max-height:calc(94dvh - 80px); margin:8px auto 0; border-radius:12px; }
+    #zoom .tour-pager { justify-content:space-between; gap:6px; }
+    @media(max-width:940px) {
+      .hero { padding:44px 0 60px; }
+      .hero-grid { grid-template-columns:1fr; gap:32px; text-align:center; }
+      .hero h1 { font-size:clamp(43px,8vw,60px); }
+      .hero p.lede { font-size:18px; margin:0 auto 22px; }
+      .hero-phones { max-width:400px; }
+      .play-web, .badges { justify-content:center; }
     }
-
-    /* Hero phones */
-    .hero-phones {
-      position: relative;
-      height: 480px;
+    @media(max-width:720px) {
+      .tour-media, .tour-foot { grid-template-columns:1fr; }
+      .tour-foot p { display:none; }
+      #tour { padding:38px 0; }
+      .tour-media { margin-top:18px; }
+      .tour-head { gap:16px; }
+      .hero-grid { display:flex; flex-direction:column; }
+      .hero-grid>div:first-child { display:contents; }
+      .hero-phones { order:1; max-width:320px; }
+      .badges { order:2; }
+      .hero-grid { gap:16px; }
+      .hero-grid :is(.eyebrow,h1,p.lede,.play-web) { margin:0; }
+      .play-web { gap:12px; font-size:14px; }
+      .play-web .play { padding:12px 16px; }
     }
-    .hero-phone {
-      position: absolute;
-      border-radius: 28px;
-      background: #0a0a0a;
-      padding: 6px 4px;
-      box-shadow:
-        inset 0 0 0 1.5px rgba(255, 255, 255, 0.18),
-        0 24px 50px rgba(15, 23, 42, 0.22);
-      overflow: hidden;
+    @media(max-width:520px) {
+      .nav-links a[href="#features"] { display:none; }
+      .nav-inner { padding-inline:10px; }
+      .brand { gap:5px; }
+      .nav-links a[href="#tour"] { display:none; }
+      .nav-links { gap:0; }
+      .nav-links a { padding:6px; }
+      .container { padding:0 16px; }
+      .badges { gap:5px; width:100%; }
+      .badges .badge { flex:1; min-width:0; padding:10px 3px; gap:4px; justify-content:center; }
+      .badge .label .main { font-size:clamp(11px,3.2vw,15px); }
+      .badge .label .small { font-size:8px; }
+      .badge svg, .badge img.store-icon { width:18px; height:18px; }
     }
-    .hero-phone img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      border-radius: 22px;
-      display: block;
-    }
-    .hero-phone-1 {
-      width: 200px;
-      height: 416px;
-      top: 30px;
-      left: 90px;
-      transform: rotate(-6deg);
-      z-index: 2;
-    }
-    .hero-phone-2 {
-      width: 200px;
-      height: 416px;
-      top: 50px;
-      right: 80px;
-      transform: rotate(6deg);
-      z-index: 1;
-    }
-
-    .mongoose-hero {
-      position: absolute;
-      right: -20px;
-      bottom: -40px;
-      width: 220px;
-      filter: drop-shadow(0 14px 22px rgba(15, 23, 42, 0.25));
-      transform: rotate(8deg);
-      z-index: 3;
-      pointer-events: none;
-    }
-
-    @media (max-width: 900px) {
-      .hero { padding: 56px 0 96px; }
-      .hero-grid { grid-template-columns: 1fr; gap: 40px; }
-      .hero h1 { font-size: 44px; }
-      .hero p.lede { font-size: 17px; }
-      .hero-phones { height: 380px; }
-      .hero-phone-1 { width: 160px; height: 336px; left: 20%; }
-      .hero-phone-2 { width: 160px; height: 336px; right: 20%; }
-      .mongoose-hero { width: 140px; right: 4%; bottom: -10px; }
-    }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 
     /* ─── Sections ─── */
     section.s {
@@ -628,6 +586,7 @@
       Mongi
     </a>
     <div class="nav-links">
+      <a href="#tour">Preview</a>
       <a href="#features">Features</a>
       <a href="#games">Games</a>
       <a href="#support">Support</a>
@@ -640,11 +599,13 @@
 <header class="hero">
   <div class="container hero-grid">
     <div>
-      <h1>Your daily<br/>puzzle <span class="accent">habit.</span></h1>
-      <p class="lede">
-        18 hand-crafted games across three categories — words, numbers, and colors.
-        Fresh puzzles every morning. Build streaks, earn rest days, never lose progress.
-      </p>
+      <p class="eyebrow">Words &nbsp; ✦ &nbsp; Numbers &nbsp; ✦ &nbsp; Colors</p>
+      <h1>18 puzzles.<br/><span class="accent">Fresh daily.</span></h1>
+      <p class="lede">Guess a word, untangle a colorful maze or make the numbers fit. Compare daily scores with friends or keep playing in Unlimited.</p>
+      <div class="play-web">
+        <a class="play" href="/play/">Play in browser ↗</a>
+        <a href="#tour">▶ Watch · 20 sec</a>
+      </div>
       <div class="badges">
         <!-- HarmonyOS AppGallery (LIVE) -->
         <a class="badge live" href="https://appgallery.huawei.com/app/detail?id=com.jadecircuit.mongi" target="_blank" rel="noopener" aria-label="Download Mongi on HarmonyOS AppGallery">
@@ -680,21 +641,52 @@
           </span>
         </a>
       </div>
-      <p class="play-web">
-        Or <a href="/play/">try the games in your browser</a> — no signup, unlimited replays, just the games.
-      </p>
     </div>
-    <div class="hero-phones">
-      <div class="hero-phone hero-phone-1">
-        <img src="assets/screenshot-game-cipher.jpg" alt="Cipher game completed with detective mongoose" />
-      </div>
-      <div class="hero-phone hero-phone-2">
-        <img src="assets/screenshot-game-cagecalc.jpg" alt="CageCalc number puzzle in progress" />
-      </div>
-      <img class="mongoose-hero" src="assets/mongoose-dance.png" alt="" />
+    <div class="hero-phones" aria-hidden="true">
+      <img class="device" src="assets/tour/words.webp" alt="" width="430" height="934" />
+      <img class="device" src="assets/tour/colors.webp" alt="" width="430" height="934" />
+      <img class="mongoose-hero" src="assets/tour/gamer.webp" alt="" width="560" style="height:auto" />
+      <span>✦</span><span>✦</span>
     </div>
   </div>
 </header>
+
+<section id="tour" aria-labelledby="tour-title">
+  <div class="container">
+    <div class="tour-head">
+      <div><p class="eyebrow">Game preview</p><h2 id="tour-title">Take a look inside Mongi</h2></div>
+      <div class="tour-controls" role="group" aria-label="Screenshots">
+        <button aria-pressed="true" data-device="phone">Phone</button>
+        <button aria-pressed="false" data-device="tablet">Tablet</button>
+      </div>
+    </div>
+    <div class="tour-media">
+      <video controls playsinline preload="none" poster="assets/tour/cover.webp" src="assets/tour/play.mp4" aria-label="Mongi gameplay, 20 seconds"></video>
+      <div class="shots">
+        <a href="assets/tour/phone1.webp"><img src="assets/tour/phone1.webp" width="900" height="1600" alt="Daily games" /></a>
+        <a href="assets/tour/phone2.webp"><img src="assets/tour/phone2.webp" width="900" height="1600" alt="Hinto" /></a>
+      </div>
+    </div>
+    <div class="tour-foot">
+      <p>Watch a round or tap a screenshot for a closer look.</p>
+      <div class="tour-pager">
+        <button aria-label="Previous screenshots" data-step="-1">←</button>
+        <output aria-live="polite">1–2 of 8</output>
+        <button aria-label="Next screenshots" data-step="1">→</button>
+      </div>
+    </div>
+    <dialog id="zoom" aria-label="Screenshot viewer">
+      <div class="tour-pager">
+        <button aria-label="Previous screenshot" data-step="-1">←</button>
+        <output aria-live="polite"></output>
+        <button aria-label="Next screenshot" data-step="1">→</button>
+        <button aria-label="Close screenshot" id="close-shot">×</button>
+      </div>
+      <img alt="" />
+    </dialog>
+  </div>
+</section>
+<script src="assets/tour/gallery.js" defer></script>
 
 <!-- ─── Features ─── -->
 <section class="s" id="features">
@@ -747,7 +739,7 @@
     <p class="kicker">The lineup</p>
     <h2>Three categories. Six games each.</h2>
     <p class="section-lede">
-      Each category is a self-contained daily experience worth 9,000 points (6 games &times; 1,500 max). Switch with one tap.
+      Each category has six games. Play the same daily puzzles as your friends and compare scores, or switch to Unlimited for practice.
     </p>
 
     <div class="games-grid">
