@@ -136,7 +136,7 @@
     <p class="crumbs"><a href="../">Privacy</a> &rsaquo; Android</p>
     <span class="platform-tag">ANDROID</span>
     <h1>Privacy Policy — Android</h1>
-    <p class="updated">Last updated: 28 December 2026 &middot; Data controller: Jade Circuit O&Uuml;, Estonia (EU)</p>
+    <p class="updated">Last updated: 1 January 2027 &middot; Data controller: Jade Circuit O&Uuml;, Estonia (EU)</p>
 
     <div class="policy">
       <div class="callout">
@@ -152,28 +152,26 @@
       </p>
 
       <h2>1. What we collect</h2>
-      <p>Guest progress stays on your device. The optional advertising and privacy services described below can also process data for guests. When you sign in, we may collect the following information.</p>
+      <p>On Android and iOS, Firebase Analytics collects game events, scores, app interactions, device information, app instance identifiers and approximate location derived from IP to understand usage. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
+      <p>Guest progress stays on your device. Firebase Analytics can collect usage data even without an account. We may also collect the following information depending on the features you use.</p>
       <ul>
-        <li><strong>Account information:</strong> your name, email address, and profile photo from your sign-in provider (Google, Apple, or Facebook).</li>
+        <li><strong>Account information:</strong> your account ID, email address, name and profile picture if provided when you sign in.</li>
         <li><strong>Game data:</strong> scores, streaks, statistics, achievements, and game progress.</li>
         <li><strong>Friend connections:</strong> friend codes and friend lists if you use the social features.</li>
         <li><strong>Avatar configuration:</strong> your custom mongoose avatar settings.</li>
         <li><strong>Push-notification tokens (FCM):</strong> if you enable streak reminders, via Firebase Cloud Messaging.</li>
-        <li><strong>Crash reports:</strong> anonymous diagnostic data for bug fixing — no personal data included.</li>
+        <li><strong>Optional feedback:</strong> your message, any screenshots and contact email you provide, account ID if signed in, app version and settings may be stored in Firebase and sent to Linear for support.</li>
       </ul>
 
       <h2>2. Android-specific considerations</h2>
       <ul>
-        <li><strong>Sign-in providers:</strong> Mongi supports Google Sign-In, Sign in with Apple, and Facebook Login. Each is optional. We only receive what the provider chooses to share (typically name + email + avatar URL).</li>
+        <li><strong>Sign-in providers:</strong> Mongi supports Google Sign-In and email sign-in. Each is optional. We only receive what the provider chooses to share (typically name + email + avatar URL).</li>
         <li><strong>Google Play Services:</strong> Mongi depends on Google Play Services for Firebase functionality (auth, Firestore, FCM). Google's privacy practices apply to that layer.</li>
-        <li><strong>Permissions:</strong> Mongi requests <code>INTERNET</code> for cloud sync, <code>POST_NOTIFICATIONS</code> for streak reminders (Android 13+), and <code>CAMERA</code> only when you scan a friend's QR code. All permissions are opt-in.</li>
+        <li><strong>Permissions:</strong> Mongi requests <code>INTERNET</code> for cloud sync, <code>POST_NOTIFICATIONS</code> for streak reminders (Android 13+), and <code>CAMERA</code> only when you scan a friend's QR code. Camera and notification access are optional.</li>
       </ul>
 
-      <h3>Optional rewarded ads for bonus puzzles</h3>
-      <p>All 18 Daily puzzles are ad-free. In versions with ads enabled, you can choose to watch a Google AdMob ad for three bonus plays and repeat after using them. Declining leaves Daily play, scores and streaks unchanged. If no ad is available, only the first three plays are free. Mongi stores the date of the pass and the number of plays locally for your profile. The pass expires at local midnight.</p>
-      <p>Accepting this policy does not authorize personalized ads. Mongi requests non-personalized ads only. Google’s consent service checks which privacy choices apply when you start the ad flow or open ad privacy settings. Where required, Google presents a separate consent form before Mongi requests an ad.</p>
-      <p>Google and its advertising partners may process your IP address (which can indicate approximate location), device identifiers, ad views, taps, video interactions and diagnostic data such as crash logs and performance. They use this information to deliver and measure ads, limit repeat views, diagnose problems and prevent fraud. Non-personalized ads can still use identifiers for these purposes. Google may receive the Android advertising ID, app set ID or other available identifiers. You can manage the advertising ID in Android settings.</p>
-      <p>Skip the offer at any time. In ad-enabled versions, open <strong>Settings → Ad privacy options</strong> to review or withdraw choices where Google provides a form. Google may process data outside the EU and applies its own retention periods. Read <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
+      <h3>Bonus puzzles</h3>
+      <p>Mongi 2.0.1 has no ads. Your device records bonus plays for your profile. You get three free plays per day for games you finished that day. The allowance resets at local midnight.</p>
 
       <h2>3. How we use it</h2>
       <ul>
@@ -182,7 +180,7 @@
         <li>Maintain your streak and game history</li>
         <li>Enable friend connections and score sharing</li>
         <li>Send streak-reminder notifications (if enabled)</li>
-        <li>Improve the app through crash reports</li>
+        <li>Understand gameplay and improve the app</li>
       </ul>
 
       <h2>4. Where your data is stored</h2>
@@ -194,10 +192,8 @@
 
       <h2>5. Third-party services</h2>
       <ul>
-        <li><strong>Google Firebase</strong> (Firestore, Authentication, Cloud Functions, Crashlytics, Cloud Messaging) — data storage, accounts, server-side logic, crash reporting, push notifications</li>
+        <li><strong>Google Firebase</strong> (Firestore, Authentication, Cloud Functions, Cloud Messaging) — data storage, accounts, server-side logic, push notifications</li>
         <li><strong>Google Sign-In</strong> — optional sign-in method</li>
-        <li><strong>Sign in with Apple</strong> — optional sign-in method</li>
-        <li><strong>Facebook Login</strong> — optional sign-in method, provided by Meta</li>
         <li><strong>Google Play Services</strong> — underlying platform services used by Firebase SDKs</li>
       </ul>
 
@@ -214,7 +210,7 @@
       <p>
         We do not sell your data. Your display name, avatar, and scores may be visible to other players
         through leaderboards, weekly leagues, and friend connections. Data is processed by Google Firebase
-        as described above. When you choose the bonus ad option, Google and its partners may process the data described in section 2.
+        as described above.
       </p>
 
       <h2>8. Your rights (GDPR)</h2>
